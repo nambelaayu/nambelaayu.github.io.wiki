@@ -1,3 +1,2 @@
 
-![Screenshot_2020-10-18-11-19-18-40](https://user-images.githubusercontent.com/128155234/226153760-c958dae3-26b6-464a-aba6-10a5fd7e4da0.png)
-Welcome to the nambelaayu.github.io wiki!
+![WhatsApp Image 2023-03-19 at 11 33 12](https://user-images.githubusercontent.com/128155234/226153880-33aa4bd9-e7ce-4e14-bcd3-caedcf5d37a9.jpeg)
